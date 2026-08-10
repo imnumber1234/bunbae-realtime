@@ -1,0 +1,9 @@
+{
+  "name": "bunbae-realtime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two phones, one shared deck. The realtime core behind Bunbae, in about 200 lines: Cloudflare Durable Objects + WebSockets, no database.",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "license": "MIT"
+}
